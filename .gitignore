@@ -52,3 +52,5 @@ screenshots/
 config/api_keys.json
 self_keys.json
 .env
+
+fix/
