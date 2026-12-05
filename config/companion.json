@@ -1,0 +1,16 @@
+{
+  "enabled": true,
+  "minimize_to_face": true,
+  "react_to_apps": true,
+  "scan_on_app_open": true,
+  "follow_cursor": true,
+  "tray": true,
+  "size": 112,
+  "pos": [
+    1379,
+    245
+  ],
+  "drowsy_after_s": 180,
+  "skin": "light",
+  "hello_done": true
+}

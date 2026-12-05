@@ -1,0 +1,80 @@
+PC report - 2026-11-13 03:00
+
+System: Windows 11 (AMD64)
+Uptime: 0d 0h 22m
+CPU: 10% across 8 logical cores
+Memory: 56% used (8.8 GB of 15.7 GB)
+Disk C:\: 94% used (6.3 GB free of 99.1 GB)
+Disk D:\: 38% used (92.7 GB free of 150.0 GB)
+Disk F:\: 57% used (95.7 GB free of 224.8 GB)
+Battery: 100% (charging)
+
+Top by CPU:
+  System Idle Process: 741%
+  python.exe: 18%
+  System: 8%
+  ProtonVPN.Client.exe: 8%
+  msedgewebview2.exe: 6%
+Top by memory:
+  MemCompression: 480 MB
+  SupportAssistAgent.exe: 471 MB
+  MsMpEng.exe: 373 MB
+  ProtonVPN.Client.exe: 359 MB
+  explorer.exe: 296 MB
+
+Device Manager faults:
+  Digital microphone device (class None, error code 28)
+
+Physical disk health:
+  OM3PDP3-AD NVMe KDI 512GB (SSD): Healthy
+
+Critical/error events in the last 7 days (System log):
+  Service Control Manager: 127
+  Microsoft-Windows-BitLocker-Driver: 96
+  Microsoft-Windows-DriverFrameworks-UserMode: 76
+  Nefarius BthPS3 Profile Driver: 18
+  Microsoft-Windows-DistributedCOM: 13
+  Microsoft-Windows-NDIS: 12
+
+System file integrity:
+  Running SFC (can take several minutes)...
+  SFC: no corrupted system files found.
+  Running DISM health check...
+  DISM: component store corruption detected.
+  Checking file system (read-only chkdsk)...
+  chkdsk: no file system problems on C:.
+
+Drivers:
+  259 drivers scanned.
+  Outdated (older than 3 years): 19
+    HidGuardian Virtual Device [SYSTEM] v1.14.3.0 dated 2018-01-19 (Benjamin Hglinger-Stelzer)
+    Thunderbolt(TM) HSA Component [SOFTWARECOMPONENT] v1.41.1030.0 dated 2020-09-24 (Intel(R) Corporation)
+    Thunderbolt(TM) Controller - 9A1B [SYSTEM] v1.41.1030.0 dated 2020-09-24 (Intel(R) Corporation)
+    Intel(R) Serial IO GPIO Host Controller - INT34C5 [SYSTEM] v30.100.2104.1 dated 2021-01-19 (Intel Corporation)
+    Intel(R) Serial IO I2C Host Controller - A0E9 [SYSTEM] v30.100.2104.1 dated 2021-01-19 (Intel Corporation)
+    Intel(R) Serial IO I2C Host Controller - A0E8 [SYSTEM] v30.100.2104.1 dated 2021-01-19 (Intel Corporation)
+    HID PCI Minidriver for ISS [HIDCLASS] v3.1.0.4477 dated 2021-07-22 (Intel)
+    Intel(R) Wireless Manageability [SOFTWARECOMPONENT] v2129.62.62.0 dated 2021-07-25 (Intel)
+    Proton VPN Windows Tunnel [NET] v0.14.0.0 dated 2021-10-13 (WireGuard LLC)
+    NVMe Firmware 10.10.00.02 [FIRMWARE] v10.10.0.2 dated 2022-03-14 (Dell, Inc.)
+    Intel(R) Dynamic Tuning Manager [SYSTEM] v8.7.10802.26924 dated 2022-04-11 (Intel)
+    Intel(R) Dynamic Tuning Generic Participant [SYSTEM] v8.7.10802.26924 dated 2022-04-11 (Intel)
+    Intel(R) Dynamic Tuning Generic Participant [SYSTEM] v8.7.10802.26924 dated 2022-04-11 (Intel)
+    Intel(R) Dynamic Tuning Generic Participant [SYSTEM] v8.7.10802.26924 dated 2022-04-11 (Intel)
+    Intel(R) Dynamic Tuning Processor Participant [SYSTEM] v8.7.10802.26924 dated 2022-04-11 (Intel)
+    ...and 4 more.
+  Unsigned drivers: 1
+    HidGuardian Virtual Device (Benjamin Hglinger-Stelzer)
+
+Driver updates available from Windows Update:
+  Western Digital Technologies - WDC_SAM - 4.55.25.661 (dated 2020-07-06)
+  Apple, Inc. USBDevice Driver Update (552.0.0.0) (dated 2025-04-25)
+  Microsoft Corporation AudioProcessingObject Driver Update (1.0.4.55794) (dated 2026-10-16)
+
+Problems found:
+  - Disk C:\ is almost full.
+  - Device 'Digital microphone device' has a fault (Code 28). Run with --update-drivers or reinstall its driver.
+  - Windows component store is damaged. Run: python pc_diagnose.py --fix
+  - 19 drivers are older than 3 years. Update graphics, network, chipset and audio first.
+  - Unsigned drivers found. They can cause crashes. Replace with signed versions.
+  - 3 driver updates are waiting. Run: python pc_diagnose.py --update-drivers
